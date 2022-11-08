@@ -20,7 +20,7 @@ GameObject(string name, params Type[] components)
 
 
 # Examples
-
+To create a Game Object the new
 ```c#
 using CosmosEngine;
 
