@@ -1,2 +1,2 @@
 # GameObject
-GameObjects are the fundamental behind any "physical" object in Cosmos.
+GameObjects are the fundamental behind any existing object in Cosmos.
