@@ -3,7 +3,7 @@
 ## Constructor
 |Constructor|Description|
 |:---|:---|
-|MinMaxInt(float min, float max)|
+|MinMaxFloat(float min, float max)|
 
 ## Properties
 |Access|Type|Property|Description|
