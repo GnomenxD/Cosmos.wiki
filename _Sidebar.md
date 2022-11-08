@@ -2,10 +2,12 @@
 ## Setup
 - WIP
 # Classes
-- [Object](https://github.com/GnomenxD/Cosmos/wiki/Object)
+- [**Object**](https://github.com/GnomenxD/Cosmos/wiki/Object)
 - [Behaviour](https://github.com/GnomenxD/Cosmos/wiki/Behaviour)
-- [GameObject](https://github.com/GnomenxD/Cosmos/wiki/GameObject)
+- [Game Object](https://github.com/GnomenxD/Cosmos/wiki/GameObject)
 - [Components](https://github.com/GnomenxD/Cosmos/wiki/Components)
-- [GameBehaviour](https://github.com/GnomenxD/Cosmos/wiki/GameBehaviour)
+- [Game Behaviour](https://github.com/GnomenxD/Cosmos/wiki/GameBehaviour)
 ## Components
 ## Game Modules
+[**Game Module**](https://github.com/GnomenxD/Cosmos/wiki/GameModule)
+## Editor
