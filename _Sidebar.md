@@ -1,4 +1,7 @@
-## Core
+# Cosmos
+## Setup
+- WIP
+# Classes
 - [Object](https://github.com/GnomenxD/Cosmos/wiki/Object)
 - [Behaviour](https://github.com/GnomenxD/Cosmos/wiki/Behaviour)
   - [GameObject](https://github.com/GnomenxD/Cosmos/wiki/GameObject)
