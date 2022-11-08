@@ -1,7 +1,7 @@
 # MinMaxFloat
 
 ## Constructor
-|Parameter|Description|
+|Constructor|Description|
 |:---|:---|
 |MinMaxInt(float min, float max)|
 
