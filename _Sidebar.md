@@ -15,5 +15,5 @@
 - [Vector2]()
 - [Colour]()
 - [Sprite]()
-- [MinMax]()
+- [MinMax](https://github.com/GnomenxD/Cosmos/wiki/MinMax)
 - [Rect]()
