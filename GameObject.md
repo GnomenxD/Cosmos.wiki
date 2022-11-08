@@ -1,4 +1,4 @@
-<sub> Inherits from: [Object](https://docs.unity3d.com/ScriptReference/Object.html) | namespace: CosmosEngine </sub>
+<sub> namespace: CosmosEngine | Inherits from: [Object](https://docs.unity3d.com/ScriptReference/Object.html) </sub>
 
 Hello What can we do?
 ## Description
