@@ -3,20 +3,37 @@ GameObjects are the fundamental behind any existing object in Cosmos.
 
 
 ### Constructors
-```c#
-GameObject()
-```
-```c#
-GameObject(string name)
-```
-```c#
-GameObject(string name, params Type[] components)
-```
+GameObject()  
+GameObject(string name)  
+GameObject(string name, params Type[] components)  
+
+| | | |
+|---|---|---|
+|GameObject()| | |
+|GameObject(string name)| | |
+|GameObject(string name, params Type[] components)| | |
+
+# Methods
+
+
+# Examples
 
 ```c#
-GameObject gameObject = new GameObject("Name");
+using CosmosEngine;
+
+public class CreateGameObjectExample : GameBehaviour
+{
+	public void NewObject()
+	{
+		GameObject gameObject = new GameObject();
+	}
+	
+	public void CreateObject()
+	{
+		GameObject gameObject = GameObject.Create();
+	}
+}
 ```
->Hello There
 
 ## Details
 
