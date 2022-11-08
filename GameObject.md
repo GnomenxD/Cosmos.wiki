@@ -5,6 +5,11 @@ Hello What can we do?
 
 # Code
 
+## Properties
+|Type|Name|Description|
+|:---|:---|:---|
+|||
+
 ## Constructors
 |Constructor|Description|
 |:---|:---|
@@ -13,10 +18,12 @@ Hello What can we do?
 |GameObject(string name, params Type[] components)|Creates a new game object with a given name and a list of [components](https://github.com/GnomenxD/Cosmos/wiki/Components) that will be added at instantiation.|
 
 ## Methods
-
+|Type|Method|Description|
+|:---|:---|:---|
+|||
 
 # Examples
-To create a Game Object the new
+Creating a game object is very simple. Either use **Create** method or create a **new** instance of the GameObject class.
 ```c#
 using CosmosEngine;
 
