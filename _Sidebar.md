@@ -11,3 +11,9 @@
 ## Game Modules
 [**Game Module**](https://github.com/GnomenxD/Cosmos/wiki/GameModule)
 ## Editor
+## Variables
+- [Vector2]()
+- [Colour]()
+- [Sprite]()
+- [MinMax]()
+- [Rect]()
