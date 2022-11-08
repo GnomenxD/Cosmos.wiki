@@ -7,7 +7,7 @@ Hello What can we do?
 
 ## Constructors
 |Constructor|Description|
-|------|---|
+|---------:|---|
 |GameObject()|Creates a new empty game object.|
 |GameObject(string name)|Creates a new empty game object with a given name.|
 |GameObject(string name, params Type[] components)|Creates a new game object with a given name and a list of [components](https://github.com/GnomenxD/Cosmos/wiki/Components) that will be added at instantiation.|
