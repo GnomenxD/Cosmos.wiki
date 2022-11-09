@@ -24,10 +24,21 @@
 - [**Game Module**](https://github.com/GnomenxD/Cosmos/wiki/GameModule)
 - [BehaviourManager]()
 - [ObjectManager]()
+## Static
+- [Time]()
+- [Mathf]()
+- [Random]()
+- [Physics]()
+- [Application]()
+- [Screen]()
+- [Input]()
+- [Draw]()
 ## Editor
+- [Debug]()
 ## Variables
 - [Vector2]()
 - [Colour]()
 - [Sprite]()
 - [MinMax](https://github.com/GnomenxD/Cosmos/wiki/MinMax)
 - [Rect]()
+- [Animation]()
