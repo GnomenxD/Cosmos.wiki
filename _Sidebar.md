@@ -12,7 +12,7 @@
 - [SpriteRenderer]()
 - [Animator]()
 - [Collider]()
-- [Rigidbody]()
+- [Rigidbody]()  
     ### Effects  
     - [TrailRenderer]()
     - [LineRenderer]()
