@@ -8,6 +8,20 @@
 - [Components](https://github.com/GnomenxD/Cosmos/wiki/Components)
 - [Game Behaviour](https://github.com/GnomenxD/Cosmos/wiki/GameBehaviour)
 ## Components
+- [Transform]()
+- [SpriteRenderer]()
+- [Animator]()
+- [Collider]()
+- [Rigidbody]()
+    ### Effects  
+    - [TrailRenderer]()
+    - [LineRenderer]()
+## UI
+- [RectTransform]()
+- [Image]()
+- [TextField]()
+- [Button]()
+- [InputField]()
 ## Game Modules
 [**Game Module**](https://github.com/GnomenxD/Cosmos/wiki/GameModule)
 ## Editor
