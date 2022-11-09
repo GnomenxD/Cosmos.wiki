@@ -24,6 +24,14 @@ It's an extension build on top of the [System.Math](https://learn.microsoft.com/
 |float|Cos(float f)|Returns the cosine of the specified angle.|
 |float|Exp(float f)|Returns e raised to the specified power.|
 |float|Log(float f)|Returns the natural logarithm of a specified number.|
+|float|Log10(float f)|Returns the base 10 logarithm of a specificed number.|
+|float|Pow(float f, float p)|Returns a specified number raised to the specified power.|
+|float|Sign(float f)|Returns an integer that indicates the sign of a floating-point number.|
+|float|Sin(float f)|Returns the sine of the specified angle.|
+|float|Sqrt(float f)|Returns the square root of a specified number.|
+|float|Sum(float[] value)|Returns the total sum of a collection of numbers.|
+|float|Tan(float f)|Returns the tangent of the specified angle.|
+|float|Truncate(float f)|Calculates the integral part of a specified floating-point number.
 
 ## Min / Max
 
