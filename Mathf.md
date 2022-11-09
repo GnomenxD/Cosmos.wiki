@@ -15,37 +15,48 @@ It's an extension build on top of the [System.Math](https://learn.microsoft.com/
 |get|NumberFormatInfo|NumberFormat||
 
 ## Math
-|Type|Method|Description|
-|:---|:---|:---|
-|float|Abs(float value)|Returns the absolute value of a floating-point number.|
-|int|Abs(int value)|Returns the absolute value of an integer number.|
-|float|Acos(float f)|Returns the angle whose cosine is the number.|
-|float|Asin(float f)|Returns the angle whose sine is the number.|
-|float|Atan2(float y, float x)|Returns the angle whose tangent is the quotient of two numbers.|
-|float|Cos(float f)|Returns the cosine of the angle.|
-|float|Exp(float f)|Returns e raised to the power.|
-|float|Log(float f)|Returns the natural logarithm of a number.|
-|float|Log10(float f)|Returns the base 10 logarithm of a number.|
-|float|Pow(float f, float p)|Returns a number raised to the specified power.|
-|float|Sign(float f)|Returns an integer that indicates the sign of a number.|
-|float|Sin(float f)|Returns the sine of the specified angle.|
-|float|Sqrt(float f)|Returns the square root of a number.|
-|float|Sum(float[] value)|Returns the total sum of a collection of numbers.|
-|float|Tan(float f)|Returns the tangent of the angle.|
-|float|Truncate(float f)|Calculates the integral part of a number.
+|Type|Method|Parameters|Description|
+|:---|:---|:---|:---|
+|float|Abs|float value|Returns the absolute value of a floating-point number.|
+|int|Abs|int value|Returns the absolute value of an integer number.|
+|float|Acos|float f|Returns the angle whose cosine is the number.|
+|float|Asin|float f|Returns the angle whose sine is the number.|
+|float|Atan2|float y, float x|Returns the angle whose tangent is the quotient of two numbers.|
+|float|Cos|float f|Returns the cosine of the angle.|
+|float|Exp|float f|Returns e raised to the power.|
+|float|Log|float f|Returns the natural logarithm of a number.|
+|float|Log10|float f|Returns the base 10 logarithm of a number.|
+|float|Pow|float f, float p|Returns a number raised to the specified power.|
+|float|Sign|float f|Returns an integer that indicates the sign of a number.|
+|float|Sin|float f|Returns the sine of the specified angle.|
+|float|Sqrt|float f|Returns the square root of a number.|
+|float|Sum|float[] value|Returns the total sum of a collection of numbers.|
+|float|Tan|float f|Returns the tangent of the angle.|
+|float|Truncate|float f|Calculates the integral part of a number.
 
 ## Min / Max
-|Type|Method|Description|
-|:---|:---|:---|
-|float|Max(float a, float b)|Returns the largest value of a or b.|
-|float|Max(float[] values)|Returns the largest of two or more values.|
-|int|Max(int a, int b)|Returns the largest value of a or b.|
-|int|Max(int[] values)|Returns the largest of two or more values.|
-|float|Min(float a, float b)|Returns the smallest value of a or b.|
-|float|Min(float[] values)|Returns the smallest of two or more values.|
-|int|Min(int a, int b)|Returns the smallest value of a or b.|
-|int|Min(int[] values)|Returns the smallest of two or more values.|
+|Type|Method|Parameters|Description|
+|:---|:---|:---|:---|
+|float|Max|float a, float b|Returns the largest value of a or b.|
+|float|Max|float[] values|Returns the largest of two or more values.|
+|int|Max|int a, int b|Returns the largest value of a or b.|
+|int|Max|int[] values|Returns the largest of two or more values.|
+|float|Min|float a, float b|Returns the smallest value of a or b.|
+|float|Min|float[] values|Returns the smallest of two or more values.|
+|int|Min|int a, int b|Returns the smallest value of a or b.|
+|int|Min|int[] values|Returns the smallest of two or more values.|
 
+```c#
+internal class MathExample : GameBehaviour
+{
+	protected override void Start()
+	{
+		float[] values = new float[] { 10, 6, 2, 8, 13, 5 };
+		Debug.Log($"Min: {Mathf.Min(values)}"); //Will output 2.
+		Debug.Log($"Max: {Mathf.Max(values)}"); //Will output 13.
+	}
+}
+```
 
 ## Round
 |Type|Method|Description|
