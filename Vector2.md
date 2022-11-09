@@ -23,9 +23,9 @@
 |get|float|this[int]|Access the x or y component using [0] or [1] respectively.|
 
 ## Constructor
-|Name|Parameter|Description|
-|:---|:---|:---|
-|Vector2|float, float|Creates a new vector with given x and y components.|
+|Parameter|Description|
+|:---|:---|
+|Vector2(float, float)|Creates a new vector with given x and y components.|
 
 ## Methods
 |Type|Method|Parameters|Description|
