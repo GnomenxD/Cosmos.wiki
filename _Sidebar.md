@@ -1,6 +1,5 @@
 # [Cosmos](https://github.com/GnomenxD/Cosmos/wiki)
-## Setup
-- WIP
+## [Setup](https://github.com/GnomenxD/Cosmos/Setup)
 # Classes
 - [**Object**](https://github.com/GnomenxD/Cosmos/wiki/Object)
 - [Behaviour](https://github.com/GnomenxD/Cosmos/wiki/Behaviour)
