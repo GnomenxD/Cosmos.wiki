@@ -43,3 +43,8 @@
 - [MinMax](https://github.com/GnomenxD/Cosmos/wiki/MinMax)
 - [Rect](https://github.com/GnomenxD/Cosmos/wiki/Rect)
 - [Animation]()
+## Collections
+- [Bag](https://github.com/GnomenxD/Cosmos/wiki/Bag)
+- [DirtyList](https://github.com/GnomenxD/Cosmos/wiki/DirtyList)
+- [Heap](https://github.com/GnomenxD/Cosmos/wiki/Heap)
+- [RandomAssortment](https://github.com/GnomenxD/Cosmos/wiki/RandomAssortment)
