@@ -1,4 +1,5 @@
-<sub> class/interface/struct | namespace: CosmosEngine | Inherits from: []()</sub>  
+<sub>**class** | inherits from **[Resource]()** | namespace **CosmosEngine.CoreModule** </sub>  
+<sub>Implements: [IObject]()</sub>  
 
 ## Properties
 |Access|Type|Name|Description|
