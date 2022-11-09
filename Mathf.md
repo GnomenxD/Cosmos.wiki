@@ -62,11 +62,29 @@ It's an extension build on top of the [System.Math](https://learn.microsoft.com/
 ## Clamp
 |Type|Method|Description|
 |:---|:---|:---|
+|float|ClampBetween(float value, float min, float max)|Clamps the value between min and max.|
+|int|ClampBetween(int value, int min, int max)|Clamps the value between min and max.|
+|float|Clamp(float value, float min, float max)|Clamps  value between min and max, returned value is scaled from 0 to 1. Returned value can be above 1 and below 0.|
+|float|Clamp(float value, float min, float max, float low, float high)|Clamps value between min and max, returned value is scaled from low to high.|
+|float|Clamp01(float value)|Clamps value between 0 and 1.|
+|int|Clamp01(int value|Clamps value to 0 or 1.|
+|float|Clamp01(flaot value, float min, float max)|Clamps value between min and max, returns the value on a scale from 0 to 1.|
 
 ## Lerp
 |Type|Method|Description|
 |:---|:---|:---|
+|float|Lerp(float min, float max, float t)|Linearly interpolates between min and max by t, while clamping the interpolant between 0 and 1.|
+|float|LerpUnclamped(float min, float max, float t)|Linearly interpolates between min and max by t, without clamping the interpolant.|
+|float|LerpAngle(float min, float max, float t)|Linearly interpolates between  min and max by t, but interpolate correctly when they wrap around 360 degrees.|
+|float|InverseLerp(float a, float b, float value)|Calculates the InverseLerp parameter between of two values.|
+|float|MoveTowards(float current, float target, flaot delta)|Moves current towards target by delta.|
+|bool|MoveTowards(float current, float taget, float delta)||
+|float|MoveTowardsAngle(float current, float target, float delta)|Moves current towards target by delta, but interpolate correctly when they wrap around 360 degrees.|
+|float|SmoothStep(float from, float to, float t)|Interpolates between from and to by t with smoothing at the limits.|
 
-## Cosmos
+## Other Methods
 |Type|Method|Description|
 |:---|:---|:---|
+|float|Bias(float x, float bias)||
+|float|DeltaAngle(float current, float target)|Calculates the shortest difference between two given angles.|
+|float|Repeat(float t, float length)|Loops the value so that is is never larget than length and never smaller than 0.|
