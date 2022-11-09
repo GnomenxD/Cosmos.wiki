@@ -1,7 +1,7 @@
 # [Cosmos](https://github.com/GnomenxD/Cosmos/wiki)
 - [Setup](https://github.com/GnomenxD/Cosmos/wiki/Setup)
 - [AssetLibrary]()
-# Classes
+## Classes
 - [**Object**](https://github.com/GnomenxD/Cosmos/wiki/Object)
 - [Behaviour](https://github.com/GnomenxD/Cosmos/wiki/Behaviour)
 - [Game Object](https://github.com/GnomenxD/Cosmos/wiki/GameObject)
