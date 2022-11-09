@@ -1,4 +1,4 @@
-<sub> namespace: CosmosEngine | Inherits from: []()</sub>
+<sub> class/interface/struct | namespace: CosmosEngine | Inherits from: []()</sub>  
 
 ## Properties
 |Access|Type|Name|Description|
