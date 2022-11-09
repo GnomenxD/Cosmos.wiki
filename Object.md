@@ -38,6 +38,7 @@ Base Class in Cosmos framework
 |T : Object|FindObjectOfType||Returns the first loaded, active and enabled object of a type.|
 |T : Object|FindObjectOfType|bool|Returns the first loaded object of a type, can include inactive objects.|
 |T[] : Object|FindObjectsOfType||Returns a collection of all loaded, active and enabled objects of a type.|
+|T[]:SpriteBatching|||
 |T[] : Object|FindObjectsOfType|bool|Returns a collection of all loaded objects of a type, can include inactive objects.|
 |[Object](https://github.com/GnomenxD/Cosmos/wiki/Object)[]|FindObjectsOfAll||Returns a collection of all loaded, active and enbaled objects.|
 |[Object](https://github.com/GnomenxD/Cosmos/wiki/Object)[]|FindObjectsOfAll|bool|Returns a collection of all loaded objects, can include inactive objects.|
