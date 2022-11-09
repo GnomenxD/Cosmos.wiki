@@ -23,6 +23,8 @@
 - [InputField]()
 ## Game Modules
 [**Game Module**](https://github.com/GnomenxD/Cosmos/wiki/GameModule)
+[BehaviourManager]()
+[ObjectManager]()
 ## Editor
 ## Variables
 - [Vector2]()
