@@ -1,4 +1,4 @@
-# Cosmos
+# [Cosmos](https://github.com/GnomenxD/Cosmos/wiki)
 ## Setup
 - WIP
 # Classes
