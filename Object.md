@@ -1,4 +1,4 @@
-<sub>namespace: CosmosEngine.CoreModule | Inherits from: [Resource](), [IObject]()</sub>
+<sub>class | Inherits: [Resource]() | Implements: [IObject]() | namespace: CosmosEngine.CoreModule </sub>
 
 Base Class in Cosmos framework
 
