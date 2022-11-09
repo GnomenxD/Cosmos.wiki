@@ -1,6 +1,6 @@
 # [Cosmos](https://github.com/GnomenxD/Cosmos/wiki)
 - [Setup](https://github.com/GnomenxD/Cosmos/wiki/Setup)
-- [AssetLibrary]()
+- [AssetLibrary](https://github.com/GnomenxD/Cosmos/wiki/AssetLibrary)
 ## Classes
 - [**Object**](https://github.com/GnomenxD/Cosmos/wiki/Object)
 - [Behaviour](https://github.com/GnomenxD/Cosmos/wiki/Behaviour)
