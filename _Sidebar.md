@@ -13,9 +13,8 @@
 - [Animator]()
 - [Collider]()
 - [Rigidbody]()  
-    ### Effects  
-    - [TrailRenderer]()
-    - [LineRenderer]()
+- [TrailRenderer]()
+- [LineRenderer]()
 ## UI
 - [RectTransform]()
 - [Image]()
