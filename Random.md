@@ -1,4 +1,4 @@
-<sub> namespace: CosmosEngine </sub>  
+<sub>**static class** | namespace **CosmosEngine**</sub>  
 A static Random class that can be used to retrive random values.
 
 ## Properties
