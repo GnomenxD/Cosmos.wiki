@@ -82,6 +82,8 @@ In the constructor section the **X** and **Y** of the [Vector2](https://github.c
 # Code Examples
 
 ### MoveTowards
+In this example we will move `currentPosition` towards the `targetPosition`, we want to accomplish this over a certain time. In an example like this, where the values are pretty easy, it's easy to calculate that with a `speed` of 2.5, this should be completed in 4 seconds.  
+Gizmos are used to highlight the `currentPosition` with a green circle.
 ```c#
 using CosmosEngine;
 
@@ -89,7 +91,7 @@ internal class MoveTowardsExmaple : GameBehaviour
 {
 	private Vector2 currentPosition = new Vector2(0, 0);
 	private Vector2 targetPosition = new Vector2(10, 0);
-	private float speed = 2.0f;
+	private float speed = 2.5f;
 
 	protected override void Update()
 	{
@@ -98,18 +100,19 @@ internal class MoveTowardsExmaple : GameBehaviour
 
 	protected override void OnDrawGizmos()
 	{
-		Gizmos.Colour = Colour.Green;
-		Gizmos.DrawCircle(currentPosition, 0.33f);
+		Gizmos.DrawCircle(currentPosition, 0.33f, Colour.Green);
 	}
 }
 ```
 ### Lerp
+In this example we will move the `currentPosition` between `startPosition` and `endPosition` with the help of user input. Using the horizontal input from the [InputManager]() (A and D or Left Arrow and Right Arrow), we can move the `interpolation` between 0 and 1.  
+Gizmos are used to highlight the `currentPosition`, `startPosition` and `endPosition` with a small circles of different colours.
 ```c#
 using CosmosEngine;
 
 internal class Vector2Example : GameBehaviour
 {
-	private Vector2 currentPosition = new Vector2(0, 0);
+	private Vector2 currentPosition;
 	private Vector2 startPosition = new Vector2(-5, 0);
 	private Vector2 endPosition = new Vector2(5, 0);
 	private float interpolation = 0.5f;
@@ -122,9 +125,9 @@ internal class Vector2Example : GameBehaviour
 
 	protected override void OnDrawGizmos()
 	{
+		Gizmos.DrawCircle(currentPosition, 0.33f, Colour.Green);
 		Gizmos.DrawCircle(startPosition, 0.2f, Colour.Blue);
 		Gizmos.DrawCircle(endPosition, 0.2f, Colour.Red);
-		Gizmos.DrawCircle(currentPosition, 0.33f, Colour.Green);
 	}
 }
 ```
