@@ -5,6 +5,10 @@ The Vector2, is a data container with two floating-point values that represents 
 
 CosmosEngine.Vector2 is build around a world space coordinate instead of using pixel space like MonoGame.Vector2. World space to pixel coordinates are ratioed `1:100`, a screen position of 200 pixels **X** and 100 pixel **Y** would be represented as `Vector2(2, 1)`.
 
+```c#
+public struct Vector2 : IEquatable<Vector2>
+```
+
 ## Static Properties
 |Access|Type|Name|Description|
 |:---|:---|:---|:---|
