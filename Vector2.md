@@ -51,7 +51,7 @@ In the constructor section the **X** and **Y** of the [Vector2](https://github.c
 |:---|:---|:---|:---|
 |float|Distance|[Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2), [Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2)|Returns the distance between two vectors.]|
 |float|DistanceSqrt|[Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2), [Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2)|Returns the squared distance between two vectors.|
-|[Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2)|MoveTowards|[Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2), [Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2), float||
+|[Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2)|MoveTowards|[Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2), [Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2), float|Moves the a vector towards another vector, ensures that the distance moved never exceeds a certain value.|
 |[Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2)|Lerp|[Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2), [Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2), float|Linearly interpolates between two vectors by an interpolation value clamped from 0 to 1.|
 |[Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2)|Lerp|[Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2), [Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2), float|Linearly interpolates between two vectors by an interpolation value.|
 |float|Angle|[Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2), [Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2)|Returns the unsigned angle in degrees between two vectors|
