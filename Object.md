@@ -1,9 +1,9 @@
 <sub>class | Inherits: [Resource]() | Implements: [IObject]() | namespace: CosmosEngine.CoreModule </sub>
 
 Base Class in Cosmos framework
-
-# Code
-
+```c#
+public abstract class Object : Resource, IObject
+```
 ## Properties
 |Access|Type|Property|Description|
 |:---|:---|:---|:---|
