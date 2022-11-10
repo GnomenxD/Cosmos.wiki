@@ -4,10 +4,7 @@
 The Vector2, is a data container with two floating-point values that represents a vector in from the world of mathematics.
 
 CosmosEngine.Vector2 is build around a world space coordinate instead of using pixel space like MonoGame.Vector2.
-A screen position of 200 pixels horizontally and 100 pixel vertically would be represented as.
-```c#
-Vector2(2, 1)
-```
+A screen position of 200 pixels horizontally and 100 pixel vertically would be represented as `Vector2(2, 1)`.
 
 ## Static Properties
 |Access|Type|Name|Description|
