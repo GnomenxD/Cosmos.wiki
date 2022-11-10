@@ -1,5 +1,13 @@
 <sub>**struct** | namespace **CosmosEngine** </sub>  
-<sub>Implements: [IEquatable\<Vector2>](https://learn.microsoft.com/en-us/dotnet/api/system.iequatable-1?view=net-7.0)</sub>  
+<sub>Implements: [IEquatable\<Vector2>](https://learn.microsoft.com/en-us/dotnet/api/system.iequatable-1?view=net-7.0)</sub>
+
+The Vector2, is a data container with two floating-point values that represents a vector in from the world of mathematics.
+
+CosmosEngine.Vector2 is build around a world space coordinate instead of using pixel space like MonoGame.Vector2.
+A screen position of 200 pixels horizontally and 100 pixel vertically would be represented as.
+```c#
+Vector2(2, 1)
+```
 
 ## Static Properties
 |Access|Type|Name|Description|
@@ -16,17 +24,19 @@
 ## Properties
 |Access|Type|Name|Description|
 |:---|:---|:---|:---|
-|get|float|Magnitude|Returns the length of this vector.|
-|get|[Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2)|Normalized|Returns this vector as a unit vector (magnitude of 1).|
-|get|float|this[int]|Access the x or y component using [0] or [1] respectively.|
-|get|float|SqrMagnitude|Returns the squared length of this vector.|
 |get, set|float|X|X component of the vector.|
 |get, set|float|Y|Y component of the vector.|
+|get|float|Magnitude|Returns the length of this vector.|
+|get|float|SqrMagnitude|Returns the squared length of this vector.|
+|get|[Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2)|Normalized|Returns this vector as a unit vector (magnitude of 1).|
+|get|float|this[int]|Access the x or y component using [0] or [1] respectively.|
 
 ## Constructor
+In the constructor section the **X** and **Y** of the [Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2) is referenced as coordinates. All other sections will reference it as the **X** and **Y** components.
 |Parameter|Description|
 |:---|:---|
-|Vector2(float, float)|Creates a new vector with given x and y components.|
+|Vector2(float)|Creates a new vector where the x and y coordinates are the same.|
+|Vector2(float, float)|Creates a new vector with a given x and y coordinates.|
 
 ## Methods
 |Type|Method|Parameters|Description|
@@ -72,3 +82,5 @@
 |[Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2) / [Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2)|Divides the x and y component of one vector with the x and y component of another vector.|
 |[Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2) == [Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2)|Returns true if two vectors are approximately equal, to allow for floating point inaccuracies.|
 |[Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2) != [Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2)|Returns true if two vectors are not approximately equal, to allow for floating point inaccuracies.|
+
+## Samples
