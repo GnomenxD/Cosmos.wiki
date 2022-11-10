@@ -79,4 +79,53 @@ In the constructor section the **X** and **Y** of the [Vector2](https://github.c
 |[Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2) == [Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2)|Returns true if two vectors are approximately equal, to allow for floating point inaccuracies.|
 |[Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2) != [Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2)|Returns true if two vectors are not approximately equal, to allow for floating point inaccuracies.|
 
-## Samples
+# Code Examples
+
+### MoveTowards
+```c#
+using CosmosEngine;
+
+internal class MoveTowardsExmaple : GameBehaviour
+{
+	private Vector2 currentPosition = new Vector2(0, 0);
+	private Vector2 targetPosition = new Vector2(10, 0);
+	private float speed = 2.0f;
+
+	protected override void Update()
+	{
+		currentPosition = Vector2.MoveTowards(currentPosition, targetPosition, speed * Time.DeltaTime);
+	}
+
+	protected override void OnDrawGizmos()
+	{
+		Gizmos.Colour = Colour.Green;
+		Gizmos.DrawCircle(currentPosition, 0.33f);
+	}
+}
+```
+### Lerp
+```c#
+using CosmosEngine;
+
+internal class Vector2Example : GameBehaviour
+{
+	private Vector2 currentPosition = new Vector2(0, 0);
+	private Vector2 startPosition = new Vector2(-5, 0);
+	private Vector2 endPosition = new Vector2(5, 0);
+	private float interpolation = 0.5f;
+
+	protected override void Update()
+	{
+		interpolation += Mathf.Clamp01(InputManager.GetAxis("horizontal") * Time.DeltaTime);
+		currentPosition = Vector2.Lerp(startPosition, endPosition, interpolation);
+	}
+
+	protected override void OnDrawGizmos()
+	{
+		Gizmos.DrawCircle(startPosition, 0.2f, Colour.Blue);
+		Gizmos.DrawCircle(endPosition, 0.2f, Colour.Red);
+		Gizmos.DrawCircle(currentPosition, 0.33f, Colour.Green);
+	}
+}
+```
+The same can be applied for the LerpUnclamped method, this will allow for interpolations outside the 0 to 1 range. Which can move the currentPosition further away than the start and end positions.
