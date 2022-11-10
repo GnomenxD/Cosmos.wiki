@@ -1,5 +1,6 @@
 <sub>**class** | namespace **CosmosEngine.Collections** </sub>  
-An unsorted collection, which allows for easy random access to elements stored.
+
+An unsorted collection, which allows for easy random access to elements stored. It is not possible to access individual elements within the list nor to remove
 ```c#
 public class RandomAssortment<T>
 ```
@@ -26,5 +27,7 @@ public class RandomAssortment<T>
 |T[]|PeekRange|int, bool|Returns a collection of random items from the collection.|
 |T|Get||Returns a random item from the collection. An item returned by Get will be marked as **used** and will not be returned again.|
 |T[]|GetRange|int|Returns a collection of random items from the collection. Item returned by Get will be marked as **used** and will not be returned again.|
+|void|Remove|T|Removes the first occurrence of a specific object from the collection.|
+|void|RemoveAll|[Predicate\<T>](https://learn.microsoft.com/en-us/dotnet/api/system.predicate-1?view=net-7.0)|Removes all the items, that match the conditions defined by the specified predicate, from the collection.|
 |void|Reset||Resets the collection, allowing all items to be returned again when using the Get method.|
 |void|Clear||Removes all elements from the collection.|
