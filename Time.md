@@ -1,4 +1,4 @@
-<sub> namespace: CosmosEngine </sub>
+<sub>**static class** | namespace **CosmosEngine**</sub>
 
 ## Properties
 |Access|Type|Property|Description|
