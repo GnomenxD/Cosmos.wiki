@@ -1,6 +1,7 @@
-<sub>class | Inherits: [Resource]() | Implements: [IObject]() | namespace: CosmosEngine.CoreModule </sub>
+<sub>**class** | Inherits: [Resource]() | namespace: CosmosEngine.CoreModule </sub>  
+<sub>Implements: [IObject]()</sub>
 
-Base Class in Cosmos framework
+Base class for all objects to derived from. Gives access to a lot of functionality that is automatically invoked through Cosmos Framework.
 ```c#
 public abstract class Object : Resource, IObject
 ```
