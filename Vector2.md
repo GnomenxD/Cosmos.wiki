@@ -81,6 +81,7 @@ In the constructor section the **X** and **Y** of the [Vector2](https://github.c
 
 # Code Examples
 
+*****
 ### MoveTowards
 In this example we will move `currentPosition` towards the `targetPosition`, we want to accomplish this over a certain time. In an example like this, where the values are pretty easy, it's easy to calculate that with a `speed` of 2.5, this should be completed in 4 seconds.  
 Gizmos are used to highlight the `currentPosition` with a green circle.
@@ -104,6 +105,7 @@ internal class MoveTowardsExmaple : GameBehaviour
 	}
 }
 ```
+*****
 ### Lerp
 In this example we will move the `currentPosition` between `startPosition` and `endPosition` with the help of user input. Using the horizontal input from the [InputManager]() (A and D or Left Arrow and Right Arrow), we can move the `interpolation` between 0 and 1.  
 Gizmos are used to highlight the `currentPosition`, `startPosition` and `endPosition` with a small circles of different colours.
@@ -132,3 +134,31 @@ internal class Vector2Example : GameBehaviour
 }
 ```
 The same can be applied for the LerpUnclamped method, this will allow for interpolations outside the 0 to 1 range. Which can move the currentPosition further away than the start and end positions.
+*****
+### Angle
+
+```c#
+using CosmosEngine;
+
+internal class Vector2Example : GameBehaviour
+{
+	private Vector2 direction;
+
+	protected override void Update()
+	{
+		Vector2 mousePosition = Camera.Main.ScreenToWorld(InputManager.MousePosition);
+		Transform.Rotate(InputManager.GetAxis("horizontal") * 90f * Time.DeltaTime);
+
+		direction = (mousePosition - Transform.Position).Normalized;
+		float angle = Vector2.SignedAngle(Transform.Up, direction);
+		Debug.QuickLog($"Angle to mouse pointer: {angle:F0}");
+	}
+
+	protected override void OnDrawGizmos()
+	{
+		Gizmos.DrawRay(Transform.Position, direction, Colour.Blue);
+		Gizmos.DrawRay(Transform.Position, Transform.Up, Colour.Red);
+		Gizmos.DrawRay(Transform.Position, Vector2.Up, Colour.Green);
+	}
+}
+```
