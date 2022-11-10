@@ -1,4 +1,5 @@
-<sub> struct | namespace: CosmosEngine </sub>  
+<sub>**struct** | namespace **CosmosEngine** </sub>  
+<sub>Implements: [IEquatable\<Vector2>](https://learn.microsoft.com/en-us/dotnet/api/system.iequatable-1?view=net-7.0)</sub>  
 
 ## Static Properties
 |Access|Type|Name|Description|
@@ -15,12 +16,12 @@
 ## Properties
 |Access|Type|Name|Description|
 |:---|:---|:---|:---|
-|get, set|float|X|X component of the vector.|
-|get, set|float|Y|Y component of the vector.|
 |get|float|Magnitude|Returns the length of this vector.|
-|get|float|SqrMagnitude|Returns the squared length of this vector.|
 |get|[Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2)|Normalized|Returns this vector as a unit vector (magnitude of 1).|
 |get|float|this[int]|Access the x or y component using [0] or [1] respectively.|
+|get|float|SqrMagnitude|Returns the squared length of this vector.|
+|get, set|float|X|X component of the vector.|
+|get, set|float|Y|Y component of the vector.|
 
 ## Constructor
 |Parameter|Description|
@@ -30,4 +31,44 @@
 ## Methods
 |Type|Method|Parameters|Description|
 |:---|:---|:---|:---|
-|void|Example|string|description|
+|void|Normalize||Makes this vector into a unit vector (magnitude of 1).|
+|void|Set|float, float|Sets the x and y components of the vector.|
+|[Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2)|Round||Rounds the x and y components of the vector to nearest integer number.|
+|[Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2)|Transform|Matrix|Creates a new [Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2) that contains a transformation of 2d-vector by the specified Matrix.|
+|[Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2)|Transform|float|Creates a new [Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2) that is rotated by an angle.|
+|bool|Equals|[Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2)|Returns true two vectors are exactly equal to this vector. Due to floating point inaccuracies, this is inapproiate to use.|
+|string|ToString||Returns the vector formatted as a string.|
+
+## Static Methods
+|Type|Method|Parameters|Description|
+|:---|:---|:---|:---|
+|float|Distance|[Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2), [Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2)|Returns the distance between two vectors.]|
+|float|DistanceSqrt|[Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2), [Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2)|Returns the squared distance between two vectors.|
+|[Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2)|MoveTowards|[Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2), [Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2), float||
+|[Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2)|Lerp|[Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2), [Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2), float|Linearly interpolates between two vectors by an interpolation value clamped from 0 to 1.|
+|[Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2)|Lerp|[Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2), [Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2), float|Linearly interpolates between two vectors by an interpolation value.|
+|float|Angle|[Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2), [Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2)|Returns the unsigned angle in degrees between two vectors|
+|float|SignedAngle|[Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2), [Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2)|Returns the signed angle in degrees between two vectors|
+|float|Dot|[Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2), [Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2)|Returns the Dot Product of two vectors.|
+|[Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2)|Perpdendicular|[Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2)|Return the vector perpendicular to the given vector. The result is always rotated 90-degrees in a counter-clockwise direction.|
+|[Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2)|Min|[Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2), [Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2)|description|
+|[Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2)|Max|[Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2), [Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2)|Returns a new vector that is made from the smallest components of two vectors.|
+|[Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2)|Round|[Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2)|Returns a new vector which components are rounded to nearest integer.|
+|[Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2)|Abs|[Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2)|Returns an absolute vector.|
+|[Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2)|Invert|[Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2)|Returns an inverted vector.|
+
+## Operators
+|Operation|Description|
+|:---|:---|
+|+[Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2)|Returns an absolute vector.|
+|-[Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2)|Returns an inverted vector.|
+|[Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2) + float|Adds a value to the x and y component of a vector.|
+|[Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2) - float|Subtracts a value from the x and y component of a vector.|
+|[Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2) * float|Multiplies the x and y component of a vector with a value.|
+|[Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2) / float|Divides the x and y component of a vector with a value.|
+|[Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2) + [Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2)|Adds the x and y component of one vector to x and y component of another vector.|
+|[Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2) - [Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2)|Subtracts the x and y component of one vector from the x and y component of another vector.|
+|[Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2) * [Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2)|Multiplies the x and y component of one vector with the x and y component of another vector.|
+|[Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2) / [Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2)|Divides the x and y component of one vector with the x and y component of another vector.|
+|[Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2) == [Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2)|Returns true if two vectors are approximately equal, to allow for floating point inaccuracies.|
+|[Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2) != [Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2)|Returns true if two vectors are not approximately equal, to allow for floating point inaccuracies.|
