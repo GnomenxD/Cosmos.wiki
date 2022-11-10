@@ -8,6 +8,12 @@ CosmosEngine.Vector2 is build around a world space coordinate instead of using p
 ```c#
 public struct Vector2 : IEquatable<Vector2>
 ```
+## Constructor
+In the constructor section the **X** and **Y** of the [Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2) is referenced as coordinates. All other sections will reference it as the **X** and **Y** components.
+|Parameter|Description|
+|:---|:---|
+|Vector2(float)|Creates a new vector where the x and y coordinates are the same.|
+|Vector2(float, float)|Creates a new vector with a given x and y coordinates.|
 
 ## Static Properties
 |Access|Type|Name|Description|
@@ -30,13 +36,6 @@ public struct Vector2 : IEquatable<Vector2>
 |get|float|SqrMagnitude|Returns the squared length of this vector.|
 |get|[Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2)|Normalized|Returns this vector as a unit vector (magnitude of 1).|
 |get|float|this[int]|Access the x or y component using [0] or [1] respectively.|
-
-## Constructor
-In the constructor section the **X** and **Y** of the [Vector2](https://github.com/GnomenxD/Cosmos/wiki/Vector2) is referenced as coordinates. All other sections will reference it as the **X** and **Y** components.
-|Parameter|Description|
-|:---|:---|
-|Vector2(float)|Creates a new vector where the x and y coordinates are the same.|
-|Vector2(float, float)|Creates a new vector with a given x and y coordinates.|
 
 ## Methods
 |Type|Method|Parameters|Description|
