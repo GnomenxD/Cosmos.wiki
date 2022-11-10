@@ -6,7 +6,17 @@
 |:---|:---|:---|:---|
 |get, set|string|Name|description|
 
+## Constructors
+|Parameter|Description|
+|:---|:---|
+|new()|description|
+
 ## Methods
 |Type|Method|Parameters|Description|
 |:---|:---|:---|:---|
 |void|Example|string|description|
+
+## Operators
+|Operation|Description|
+|:---|:---|
+|this + this|description|
