@@ -1,7 +1,7 @@
 <sub>**static class** | namespace **CosmosEngine**</sub>  
 Provides constants and static methods for trigonometric, logarithmic, common mathematical functions, linear interpolation, clamping and other useful functionality to use within the Cosmos framework.
 
-It's an extension build on top of the [System.Math](https://learn.microsoft.com/en-us/dotnet/api/system.math?view=net-7.0) library. So many of the same functions are present in both classe, [Mathf]() is just build on using floating-point number.
+It's a static class, using a lot of the functionality found in [System.MathF](https://learn.microsoft.com/en-us/dotnet/api/system.mathf?view=net-7.0), but with some additional methods. It was created
 
 ## Properties
 |Access|Type|Name|Description|
@@ -77,12 +77,12 @@ internal class MathExample : GameBehaviour
 |float|ClampBetween|float, float, float|Clamps the value between min and max.|
 |int|ClampBetween|int, int, int|Clamps the value between min and max.|
 |float|Clamp|float, float, float|Clamps  value between min and max, returned value is scaled from 0 to 1. Returned value can be above 1 and below 0.|
-|float|Clamp|float, float, float, float, float)|Clamps value between min and max, returned value is scaled from low to high.|
+|float|Clamp|float, float, float, float, float|Clamps value between min and max, returned value is scaled from low to high.|
 |float|Clamp01|float|Clamps value between 0 and 1.|
 |int|Clamp01|int|Clamps value to 0 or 1.|
 |float|Clamp01|flaot, float, float|Clamps value between min and max, returns the value on a scale from 0 to 1.|
 
-## Lerp
+## Interpolation
 |Type|Method|Parameters|Description|
 |:---|:---|:---|:---|
 |float|Lerp|float, float, float|Linearly interpolates between min and max by t, while clamping the interpolant between 0 and 1.|
