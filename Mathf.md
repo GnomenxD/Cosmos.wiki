@@ -16,9 +16,9 @@ public static class Mathf
 |get|float|Deg2Rad|Degrees-to-radians conversion contant.|
 |get|float|Rad2Deg|Radians-to-degrees conversion contant.|
 |get|float|kEpsilon|An arbitrary small number, used when comparing floating point to work with inaccuracies.|
-|get|NumberFormatInfo|NumberFormat|The [NumberFormatInfo](https://learn.microsoft.com/en-us/dotnet/api/system.globalization.numberformatinfo?view=net-7.0) which is commonly used in the Cosmos Framework.|
+|get|[NumberFormatInfo](https://learn.microsoft.com/en-us/dotnet/api/system.globalization.numberformatinfo?view=net-7.0)|NumberFormat|The [NumberFormatInfo](https://learn.microsoft.com/en-us/dotnet/api/system.globalization.numberformatinfo?view=net-7.0) which is commonly used in the Cosmos Framework.|
 
-## Math
+## MathF
 |Type|Method|Parameters|Description|
 |:---|:---|:---|:---|
 |float|Abs|float|Returns the absolute value of a floating-point number.|
@@ -86,9 +86,32 @@ public class MathExample : GameBehaviour
 |int|[Clamp01](https://github.com/GnomenxD/Cosmos/wiki/Mathf#clamp01float-value)|int|Clamps value to 0 or 1.|
 |float|[Clamp01](https://github.com/GnomenxD/Cosmos/wiki/Mathf#clamp01float-value-float-min-float-max)|flaot, float, float|Clamps value between min and max, returns the value on a scale from 0 to 1.|
 
+## Interpolation
+|Type|Method|Parameters|Description|
+|:---|:---|:---|:---|
+|float|Lerp|float, float, float|Linearly interpolates between min and max by t, while clamping the interpolant between 0 and 1.|
+|float|LerpUnclamped|float, float, float|Linearly interpolates between min and max by t, without clamping the interpolant.|
+|float|LerpAngle|float, float, float|Linearly interpolates between  min and max by t, but interpolate correctly when they wrap around 360 degrees.|
+|float|InverseLerp|float, float, float|Calculates the InverseLerp parameter between of two values.|
+|float|MoveTowards|float, float, float|Moves value towards the target by a certain amount.|
+|bool|MoveTowards|ref float, float, float|Moves value towards the target by a certain amount, returns true or false depending if value has reached the target.|
+|float|MoveTowardsAngle|float, float, float|Moves current towards target by delta, but interpolate correctly when they wrap around 360 degrees.|
+|float|SmoothStep|float, float, float|Interpolates between two values by t with smoothing at the limits.|
+
+## Methods
+|Type|Method|Parameters|Description|
+|:---|:---|:---|:---|
+|float|Bias|float, float||
+|float|DeltaAngle|float, float|Calculates the shortest difference between two given angles.|
+|float|Repeat|float, float|Loops the value so that is is never larget than length and never smaller than 0.|
+
+# Code Examples
+*****
 ### ClampBetween(float value, float min, float max)
 Also works for interger numbers.
 ```c#
+using CosmosEngine;
+
 public class ClampExample : GameBehaviour
 {
 	protected override void Start()
@@ -100,6 +123,8 @@ public class ClampExample : GameBehaviour
 ```
 ### Clamp(float value, float min, float max)
 ```c#
+using CosmosEngine;
+
 public class ClampExample : GameBehaviour
 {
 	protected override void Start()
@@ -113,6 +138,8 @@ public class ClampExample : GameBehaviour
 ```
 ### Clamp(float value, float min, float max, float low, float high)
 ```c#
+using CosmosEngine;
+
 public class ClampExample : GameBehaviour
 {
 	protected override void Start()
@@ -126,6 +153,8 @@ public class ClampExample : GameBehaviour
 ### Clamp01(float value)
 Clamp01 also works for interger numbers, will clamp the value to either 0 or 1.
 ```c#
+using CosmosEngine;
+
 public class ClampExample : GameBehaviour
 {
 	protected override void Start()
@@ -137,6 +166,8 @@ public class ClampExample : GameBehaviour
 ```
 ### Clamp01(float value, float min, float max)
 ```c#
+using CosmosEngine;
+
 public class ClampExample : GameBehaviour
 {
 	protected override void Start()
@@ -146,22 +177,4 @@ public class ClampExample : GameBehaviour
 		float v3 = Mathf.Clamp01(15, 5, 15);    //Output: 1.0
 	}
 ```
-
-## Interpolation
-|Type|Method|Parameters|Description|
-|:---|:---|:---|:---|
-|float|Lerp|float, float, float|Linearly interpolates between min and max by t, while clamping the interpolant between 0 and 1.|
-|float|LerpUnclamped|float, float, float|Linearly interpolates between min and max by t, without clamping the interpolant.|
-|float|LerpAngle|float, float, float|Linearly interpolates between  min and max by t, but interpolate correctly when they wrap around 360 degrees.|
-|float|InverseLerp|float, float, float|Calculates the InverseLerp parameter between of two values.|
-|float|MoveTowards|float, float, float|Moves value towards the target by a certain amount.|
-|bool|MoveTowards|ref float, float, float|Moves value towards the target by a certain amount, returns true or false depending if value has reached the target.|
-|float|MoveTowardsAngle|float, float, float|Moves current towards target by delta, but interpolate correctly when they wrap around 360 degrees.|
-|float|SmoothStep|float, float, float|Interpolates between from and to by t with smoothing at the limits.|
-
-## Other Methods
-|Type|Method|Parameters|Description|
-|:---|:---|:---|:---|
-|float|Bias|float, float||
-|float|DeltaAngle|float, float|Calculates the shortest difference between two given angles.|
-|float|Repeat|float, float|Loops the value so that is is never larget than length and never smaller than 0.|
+*****
