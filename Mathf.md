@@ -15,8 +15,8 @@ public static class Mathf
 |get|float|Infinity|Represents the largest possible value of float.|
 |get|float|Deg2Rad|Degrees-to-radians conversion contant.|
 |get|float|Rad2Deg|Radians-to-degrees conversion contant.|
-|get|float|kEpsilon||
-|get|NumberFormatInfo|NumberFormat||
+|get|float|kEpsilon|An arbitrary small number, used when comparing floating point to work with inaccuracies.|
+|get|NumberFormatInfo|NumberFormat|The [NumberFormatInfo](https://learn.microsoft.com/en-us/dotnet/api/system.globalization.numberformatinfo?view=net-7.0) which is commonly used in the Cosmos Framework.|
 
 ## Math
 |Type|Method|Parameters|Description|
@@ -154,8 +154,8 @@ public class ClampExample : GameBehaviour
 |float|LerpUnclamped|float, float, float|Linearly interpolates between min and max by t, without clamping the interpolant.|
 |float|LerpAngle|float, float, float|Linearly interpolates between  min and max by t, but interpolate correctly when they wrap around 360 degrees.|
 |float|InverseLerp|float, float, float|Calculates the InverseLerp parameter between of two values.|
-|float|MoveTowards|float, float, float|Moves current towards target by delta.|
-|bool|MoveTowards|float, float, float||
+|float|MoveTowards|float, float, float|Moves value towards the target by a certain amount.|
+|bool|MoveTowards|ref float, float, float|Moves value towards the target by a certain amount, returns true or false depending if value has reached the target.|
 |float|MoveTowardsAngle|float, float, float|Moves current towards target by delta, but interpolate correctly when they wrap around 360 degrees.|
 |float|SmoothStep|float, float, float|Interpolates between from and to by t with smoothing at the limits.|
 
