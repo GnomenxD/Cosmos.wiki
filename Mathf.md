@@ -1,7 +1,7 @@
 <sub>**static class** | namespace **CosmosEngine**</sub>  
 Provides constants and static methods for trigonometric, logarithmic, common mathematical functions, linear interpolation, clamping and other useful functionality to use within the Cosmos framework.
 
-It's a static class, using a lot of the functionality found in [System.MathF](https://learn.microsoft.com/en-us/dotnet/api/system.mathf?view=net-7.0), but with some additional methods. It was created
+It's a static class, using a lot of the functionality found in [System.MathF](https://learn.microsoft.com/en-us/dotnet/api/system.mathf?view=net-7.0), but with some additional methods. It was created to contain functionality in one namespace instead of constantly referencing multiple namespaces where the same could be used.
 
 ## Properties
 |Access|Type|Name|Description|
@@ -47,7 +47,7 @@ It's a static class, using a lot of the functionality found in [System.MathF](ht
 |int|Min|int[]|Returns the smallest of two or more values.|
 
 ```c#
-internal class MathExample : GameBehaviour
+public class MathExample : GameBehaviour
 {
 	protected override void Start()
 	{
@@ -74,13 +74,67 @@ internal class MathExample : GameBehaviour
 ## Clamp
 |Type|Method|Parameters|Description|
 |:---|:---|:---|:---|
-|float|ClampBetween|float, float, float|Clamps the value between min and max.|
+|float|[ClampBetween]()|float, float, float|Clamps the value between min and max.|
 |int|ClampBetween|int, int, int|Clamps the value between min and max.|
-|float|Clamp|float, float, float|Clamps  value between min and max, returned value is scaled from 0 to 1. Returned value can be above 1 and below 0.|
-|float|Clamp|float, float, float, float, float|Clamps value between min and max, returned value is scaled from low to high.|
+|float|[Clamp](https://github.com/GnomenxD/Cosmos/wiki/Mathf#clampfloat-value-float-min-float-max)|float, float, float|Clamps value between min and max, returned value is scaled from 0 to 1.|
+|float|[Clamp](https://github.com/GnomenxD/Cosmos/wiki/Mathf#clampfloat-value-float-min-float-max-float-low-float-high)|float, float, float, float, float|Clamps value between min and max, returned value is scaled from low to high.|
 |float|Clamp01|float|Clamps value between 0 and 1.|
 |int|Clamp01|int|Clamps value to 0 or 1.|
 |float|Clamp01|flaot, float, float|Clamps value between min and max, returns the value on a scale from 0 to 1.|
+
+### Clamp Between
+```c#
+public class MathExample : GameBehaviour
+{
+	protected override void Start()
+	{
+		float v1 = Mathf.ClampBetween(10, 5, 15);   //Output: 10
+		float v2 = Mathf.ClampBetween(2, 5, 15);    //Output: 5
+		float v3 = Mathf.ClampBetween(20, 5, 15);   //Output: 15
+	}
+```
+*****
+### Clamp(float value, float min, float max)
+```c#
+public static float Clamp(float value, float min, float max);
+```
+```c#
+public class MathExample : GameBehaviour
+{
+	protected override void Start()
+	{
+		//Clamp can return below 0 and above 1.
+		float v1 = Mathf.Clamp(15, 10, 20);	//Output: 0.5
+		float v2 = Mathf.Clamp(10, 10, 20);	//Output: 0.0
+		float v3 = Mathf.Clamp(20, 10, 20);	//Output: 1.0
+	}
+}
+```
+*****
+### Clamp(float value, float min, float max, float low, float high)
+```c#
+public class MathExample : GameBehaviour
+{
+	protected override void Start()
+	{
+		float v1 = Mathf.Clamp(15, 10, 20, 50, 100);	//Output: 75
+		float v2 = Mathf.Clamp(10, 10, 20, 50, 100);	//Output: 50
+		float v3 = Mathf.Clamp(20, 10, 20, 50, 100);	//Output: 100
+	}
+}
+```
+*****
+### Clamp01
+```c#
+public class MathExample : GameBehaviour
+{
+	protected override void Start()
+	{
+		float v1 = Mathf.ClampBetween(10, 5, 15);   //Output: 10
+		float v2 = Mathf.ClampBetween(2, 5, 15);    //Output: 5
+		float v3 = Mathf.ClampBetween(20, 5, 15);   //Output: 15
+	}
+```
 
 ## Interpolation
 |Type|Method|Parameters|Description|
