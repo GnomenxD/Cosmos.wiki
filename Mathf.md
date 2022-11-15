@@ -3,6 +3,10 @@ Provides constants and static methods for trigonometric, logarithmic, common mat
 
 It's a static class, using a lot of the functionality found in [System.MathF](https://learn.microsoft.com/en-us/dotnet/api/system.mathf?view=net-7.0), but with some additional methods. It was created to contain functionality in one namespace instead of constantly referencing multiple namespaces where the same could be used.
 
+```c#
+public static class Mathf
+```
+
 ## Properties
 |Access|Type|Name|Description|
 |:---|:---|:---|:---|
@@ -82,9 +86,10 @@ public class MathExample : GameBehaviour
 |int|Clamp01|int|Clamps value to 0 or 1.|
 |float|Clamp01|flaot, float, float|Clamps value between min and max, returns the value on a scale from 0 to 1.|
 
-### Clamp Between
+### ClampBetween(float value, float min, float max)
+Works for interger numbers as well.
 ```c#
-public class MathExample : GameBehaviour
+public class ClampExample : GameBehaviour
 {
 	protected override void Start()
 	{
@@ -93,13 +98,9 @@ public class MathExample : GameBehaviour
 		float v3 = Mathf.ClampBetween(20, 5, 15);   //Output: 15
 	}
 ```
-*****
 ### Clamp(float value, float min, float max)
 ```c#
-public static float Clamp(float value, float min, float max);
-```
-```c#
-public class MathExample : GameBehaviour
+public class ClampExample : GameBehaviour
 {
 	protected override void Start()
 	{
@@ -110,10 +111,9 @@ public class MathExample : GameBehaviour
 	}
 }
 ```
-*****
 ### Clamp(float value, float min, float max, float low, float high)
 ```c#
-public class MathExample : GameBehaviour
+public class ClampExample : GameBehaviour
 {
 	protected override void Start()
 	{
@@ -123,16 +123,27 @@ public class MathExample : GameBehaviour
 	}
 }
 ```
-*****
-### Clamp01
+### Clamp01(float value)
+Works for interger numbers as well.
 ```c#
-public class MathExample : GameBehaviour
+public class ClampExample : GameBehaviour
 {
 	protected override void Start()
 	{
-		float v1 = Mathf.ClampBetween(10, 5, 15);   //Output: 10
-		float v2 = Mathf.ClampBetween(2, 5, 15);    //Output: 5
-		float v3 = Mathf.ClampBetween(20, 5, 15);   //Output: 15
+		float v1 = Mathf.Clamp01(0.5f);		//Output: 0.5
+		float v2 = Mathf.Clamp01(-0.5f);	//Output: 0.0
+		float v3 = Mathf.Clamp01(1.5f);		//Output: 1.0
+	}
+```
+### Clamp01(float value, float min, float max)
+```c#
+public class ClampExample : GameBehaviour
+{
+	protected override void Start()
+	{
+		float v1 = Mathf.Clamp01(10, 5, 15);	//Output: 0.5
+		float v2 = Mathf.Clamp01(2, 5, 15);	//Output: 0.0
+		float v3 = Mathf.Clamp01(15, 5, 15);    //Output: 1.0
 	}
 ```
 
