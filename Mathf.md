@@ -78,16 +78,16 @@ public class MathExample : GameBehaviour
 ## Clamp
 |Type|Method|Parameters|Description|
 |:---|:---|:---|:---|
-|float|[ClampBetween]()|float, float, float|Clamps the value between min and max.|
-|int|ClampBetween|int, int, int|Clamps the value between min and max.|
+|float|[ClampBetween](https://github.com/GnomenxD/Cosmos/wiki/Mathf#clampbetweenfloat-value-float-min-float-max)|float, float, float|Clamps the value between min and max.|
+|int|[ClampBetween](https://github.com/GnomenxD/Cosmos/wiki/Mathf#clampbetweenfloat-value-float-min-float-max)|int, int, int|Clamps the value between min and max.|
 |float|[Clamp](https://github.com/GnomenxD/Cosmos/wiki/Mathf#clampfloat-value-float-min-float-max)|float, float, float|Clamps value between min and max, returned value is scaled from 0 to 1.|
 |float|[Clamp](https://github.com/GnomenxD/Cosmos/wiki/Mathf#clampfloat-value-float-min-float-max-float-low-float-high)|float, float, float, float, float|Clamps value between min and max, returned value is scaled from low to high.|
-|float|Clamp01|float|Clamps value between 0 and 1.|
-|int|Clamp01|int|Clamps value to 0 or 1.|
-|float|Clamp01|flaot, float, float|Clamps value between min and max, returns the value on a scale from 0 to 1.|
+|float|[Clamp01](https://github.com/GnomenxD/Cosmos/wiki/Mathf#clamp01float-value)|float|Clamps value between 0 and 1.|
+|int|[Clamp01](https://github.com/GnomenxD/Cosmos/wiki/Mathf#clamp01float-value)|int|Clamps value to 0 or 1.|
+|float|[Clamp01](https://github.com/GnomenxD/Cosmos/wiki/Mathf#clamp01float-value-float-min-float-max)|flaot, float, float|Clamps value between min and max, returns the value on a scale from 0 to 1.|
 
 ### ClampBetween(float value, float min, float max)
-Works for interger numbers as well.
+Also works for interger numbers.
 ```c#
 public class ClampExample : GameBehaviour
 {
@@ -104,7 +104,7 @@ public class ClampExample : GameBehaviour
 {
 	protected override void Start()
 	{
-		//Clamp can return below 0 and above 1.
+		//Clamp can return below 0 and above 1. Use Clamp01 to only return value between 0 and 1.
 		float v1 = Mathf.Clamp(15, 10, 20);	//Output: 0.5
 		float v2 = Mathf.Clamp(10, 10, 20);	//Output: 0.0
 		float v3 = Mathf.Clamp(20, 10, 20);	//Output: 1.0
@@ -124,7 +124,7 @@ public class ClampExample : GameBehaviour
 }
 ```
 ### Clamp01(float value)
-Works for interger numbers as well.
+Clamp01 also works for interger numbers, will clamp the value to either 0 or 1.
 ```c#
 public class ClampExample : GameBehaviour
 {
