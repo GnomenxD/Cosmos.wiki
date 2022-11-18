@@ -1,4 +1,4 @@
-<sub>**class** | Inherits: [**Resource**]() | namespace **CosmosFramework.CoreModule** </sub>  
+<sub>**abstract class** | Inherits: [**Resource**](https://github.com/GnomenxD/Cosmos/wiki/Resource) | namespace **CosmosFramework.CoreModule** </sub>  
 <sub>Implements: [IObject]()</sub>
 
 Base class for all objects to derived from. Gives access to a lot of functionality that is automatically invoked through Cosmos Framework.
